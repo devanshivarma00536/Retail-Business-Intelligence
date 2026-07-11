@@ -1,9 +1,14 @@
 import streamlit as st
 import pandas as pd
 import plotly.express as px
+from pathlib import Path
+
+# Base project directory
+BASE_DIR = Path(__file__).resolve().parent.parent
 
 # Load dataset
-df = pd.read_csv(r"C:\Users\Raduv\Documents\Retail-Business-Intelligence\data\cleaned\clean_superstore.csv"
+df = pd.read_csv(
+    BASE_DIR / "data" / "cleaned" / "clean_superstore.csv"
 )
 # Sidebar
 st.sidebar.title("Filters")
